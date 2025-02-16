@@ -1,11 +1,28 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <Config>
 	<Slave>
-		<!-- Slave description -->
-		<Description>Traffic light</Description>
-		<!-- Slave ID -->
-		<id>1</id>
-		<!-- Slave config file (without *.xml extension) -->
-		<config>traffic-light</config>
+		<Description>МКР1</Description>
+		<id>1</id>		
+		<config>MKP1</config>
+	</Slave>
+	 <Slave>
+		<Description>МКР2</Description>
+		<id>2</id>
+		<config>MKP2</config>
+	</Slave>
+		<Slave>
+		<Description>МКР3</Description>
+		<id>3</id>		
+		<config>MKP3</config>
+	</Slave>
+	 <Slave>
+		<Description>МКР4</Description>
+		<id>4</id>
+		<config>MKP4</config>
+	</Slave>
+		<Slave>
+		<Description>МКР5</Description>
+		<id>5</id>		
+		<config>MKP5</config>
 	</Slave>
 </Config>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Config>
+	<InputRegister>
+		<address>123</address>
+		<description>Температура</description>
+		<value>0</value>
+	</InputRegister>
+
+	<InputRegister>
+		<address>137</address>
+		<description>Уставка</description>
+		<value>0</value>
+	</InputRegister>
+</Config>

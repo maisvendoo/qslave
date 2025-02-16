@@ -121,7 +121,7 @@ protected:
     /*!    Modbus functions     */
 
     void readDiscreteValues(QByteArray data, QMap<quint16, data_unit_t<bool>> &dv);
-    void readRegisterValues(QByteArray data, QMap<quint16, data_unit_t<quint16>> &rv);
+    void readRegisterValues(QByteArray data, QMap<quint16,  data_unit_t<quint16>> &rv);
 
     void writeDiscreteValues(QByteArray data, QMap<quint16, data_unit_t<bool>> &dv);
     void writeRegisterValues(QByteArray data, QMap<quint16, data_unit_t<quint16>> &rv);
