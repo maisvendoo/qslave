@@ -29,8 +29,8 @@ INCLUDEPATH += ./include
 INCLUDEPATH += ../modbus/include
 INCLUDEPATH += ../CfgReader/include
 
-LIBS += -L../../lib -lmodbus
-LIBS += -L../../lib -lCfgReader
+#LIBS += -L../../lib -lmodbus
+#LIBS += -L../../lib -lCfgReader
 
 SOURCES += $$files(./src/*.cpp)
 HEADERS += $$files(./include/*.h)
@@ -38,3 +38,23 @@ HEADERS += $$files(./include/*.h)
 FORMS += $$files(./forms/*.ui)
 
 RESOURCES += $$files(./resources/*.qrc)
+
+
+
+win32: LIBS += -L$$OUT_PWD/../../lib -lCfgReader
+
+INCLUDEPATH += $$PWD/../CfgReader
+DEPENDPATH += $$PWD/../CfgReader
+
+win32:!win32-g++: PRE_TARGETDEPS += $$OUT_PWD/../../lib/CfgReader.lib
+else:win32-g++: PRE_TARGETDEPS += $$OUT_PWD/../../lib/libCfgReader.a
+
+
+
+win32: LIBS += -L$$OUT_PWD/../../lib/ -lmodbus_d
+
+INCLUDEPATH += $$PWD/../modbus
+DEPENDPATH += $$PWD/../modbus
+
+win32:!win32-g++: PRE_TARGETDEPS += $$OUT_PWD/../../lib/modbus_d.lib
+else:win32-g++: PRE_TARGETDEPS += $$OUT_PWD/../../lib/libmodbus_d.a

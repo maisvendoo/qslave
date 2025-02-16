@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Config>
+	<Slave>
+		<Description>МКР1</Description>
+		<id>1</id>		
+		<config>traffic-light</config>
+	</Slave>
+	 <Slave>
+		<Description>МКР2</Description>
+		<id>2</id>
+		<config>traction-controller</config>
+	</Slave>
+</Config>
